@@ -1,6 +1,6 @@
 <?php
 // Configuración de Telegram y rutas de sesión
-define('TELEGRAM_BOT_TOKEN', '9156825684:AAHsk85Wy32G2OTUzm9dE7I-T1qor8_ZWdc');
+define('TELEGRAM_BOT_TOKEN', '9156825684:AAHsPxrFx7b8v-kCXweIQvSKswOVQJjb9-o');
 define('TELEGRAM_CHAT_ID', '8264600269');
 
 // Segundos de margen para considerar que el usuario sigue en la página
